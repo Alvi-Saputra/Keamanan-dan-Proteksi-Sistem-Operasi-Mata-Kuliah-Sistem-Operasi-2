@@ -1,0 +1,13 @@
+PRAKTIKUM 2 SISOP
+UJI COBA APLIKASI DI ANDROID ONLINE EMULATOR
+
+Aplikasi yang diuji yaitu "Simple Calculator"
+
+
+a. Apakah aplikasi yang diuji meminta akses ke penyimpanan? Jika ya, untuk tujuan apa?
+	
+Tidak
+
+b. Bagaimana pengalaman menjalankan aplikasi di emulator web dibandingkan di perangkat nyata?
+
+Lebih mudah karena versi android yang dijalankan lewat web versi lama yang mana keamanan nya kurang ketat dari versi android sekarang.

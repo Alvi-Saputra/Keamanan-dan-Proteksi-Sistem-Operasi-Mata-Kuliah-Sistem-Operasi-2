@@ -1,0 +1,13 @@
+PRAKTIKUM 3 SISOP
+PEMETAAN SERANGAN DENGAN MITRE ATT&CK NAVIGATOR
+
+
+a.	Pilih satu teknik serangan dari matriks Mobile (selain T1474). Sebutkan ID teknik, nama, dan deskripsi singkat!
+
+ID Teknik: T1660
+Nama: Phising
+Deskripsi: Phising adalah teknik di mana penyerang mengelabui pengguna perangkat seluler untuk mengklik tautan berbahaya, memasukkan kredensial, atau mengunduh aplikasi jahat melalui pesan teks (smishing), email, media sosial, atau pesan instan.
+
+b.	Berdasarkan hasil analisis MobSF di Praktikum 1, teknik serangan apa yang paling mungkin terjadi pada APK yang Anda uji? Jelaskan alasannya!
+
+Berdasarkan hasil analisis MobSF yang saya paparkan, teknik serangan yang paling mungkin terjadi pada APK tersebut adalah Eksploitasi Komponen yang Diekspor (Exploitation of Exported Components), yang berkorelasi erat dengan teknik T1573.001 - Encrypted Channel: Symmetric Cryptography atau T1574.010 - Hijack Execution Flow: Services File Permissions/Weaknesses pada tahap Defense Evasion dan Execution, namun akar masalah utamanya adalah komponen aplikasi yang tidak dilindungi.

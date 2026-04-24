@@ -1,0 +1,15 @@
+PRAKTIKUM 4 SISOP
+ANALISIS PERILAKU APLIKASI DENGAN OBJECTION + FRIDA (ONLINE/SANDBOX)
+
+Aplikasi yang diuji yaitu "Simple Calculator.apk"
+
+
+a.	Sebutkan minimal 2 perilaku aplikasi yang mencurigakan (jika ada)!
+
+tidak ada prilaku yang mencurigakan di aplikasi Simple Calculator ini
+
+b.	Jika aplikasi terlihat aman, jelaskan indikator apa yang membuat Anda yakin?
+
+Tidak ada permintaan izin berbahaya (CAMERA, LOCATION, CONTACTS).
+Tidak ada koneksi jaringan ke server eksternal (network traffic kosong).
+Kode bersih tanpa obfuscation atau perilaku phishing yang terlihat.

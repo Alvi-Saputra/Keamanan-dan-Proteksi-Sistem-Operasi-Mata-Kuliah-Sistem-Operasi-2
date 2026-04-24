@@ -1,0 +1,17 @@
+PRAKTIKUM 5 SISOP
+VERIFIKASI IZIN DAN KEAMANAN APLIKASI (STUDI KASUS)
+
+Aplikasi yang diuji yaitu "Simple Calculator.apk"
+
+
+a.	Berapa banyak tracker yang ditemukan Exodus Privacy pada APK yang Anda uji? Sebutkan nama trackernya!
+
+0 tracker - Tidak ditemukan signature tracker apapun seperti Google Analytics, Firebase, atau Crashlytics
+
+b.	Apa hasil scan VirusTotal? Apakah APK terdeteksi sebagai malware?
+
+Tidak terdeteksi malware - 0 dari 60+ engine antivirus melaporkan sebagai berbahaya
+
+c.	Berdasarkan hasil kedua tools di atas, apakah Anda akan merekomendasikan aplikasi ini untuk diinstal? Jelaskan!
+
+Rekomendasi tapi jika ada kalkulus bawaan buat apa instal aplikasi kalkulator lagi kecuali kalkulator bawaan hp tidak lengkap sangat rekomendasi untuk install aplikasi ini.

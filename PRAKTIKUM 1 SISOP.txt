@@ -1,0 +1,17 @@
+PRAKTIKUM 1 SISOP
+KEAMANAN APK DENGAN MOBSF (WEB-BASED)
+
+Aplikasi yang diuji yaitu "Simple Calculator.apk"
+
+a.    5 izin (permissions) yang diminta aplikasi. Menurut Anda, apakah izin tersebut wajar untuk fungsi aplikasi?
+android.permission.ACCESS_ADSERVICES_AD_ID = normal
+android.permission.ACCESS_NETWORK_STATE = normal
+android.permission.INTERNET = normal
+android.permission.VIBRATE = normal
+android.permission.WAKE_LOCK = normal
+
+saya rasa dari kelima izin yang ada pada aplikasi ini semuanya wajar.
+
+b.	Identifikasi minimal satu "security warning" dari hasil scan. Jelaskan potensi risikonya!
+
+Data Aplikasi dapat Dicadangkan [android:allowBackup=true] dengan status warning Opsi ini memungkinkan siapa pun untuk mencadangkan data aplikasi Anda melalui adb. Ini memungkinkan pengguna yang telah mengaktifkan debugging USB untuk menyalin data aplikasi dari perangkat.
